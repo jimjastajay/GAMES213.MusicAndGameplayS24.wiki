@@ -28,12 +28,12 @@ Plan your presentations to be between 5 and 10 min
 
 We're going to have 3 'show-and-tell' days, one for each broad category of music game:
 
-Sound Toys: February 24th
+Sound Toys: Friday, February 23rd
 
-Rhythm Games: March 31st
+Rhythm Games: Friday, March 29th
 
-Synesthetic/Hybrid Games: April 28th
+Synesthetic/Hybrid Games: Friday, April 19th
 
-So, for example, if you pick ElectroPlankton, a sound toy, you will need to present your slides on Monday, February 20th
+So, for example, if you pick ElectroPlankton, a sound toy, you will need to present your slides on Friday, February 23rd
 
 On these days we will use your critical play studies to examine how music can be informed by gameplay (and vice versa).
