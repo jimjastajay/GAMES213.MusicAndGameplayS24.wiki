@@ -14,7 +14,7 @@ Submit the rules [here](https://drive.google.com/drive/folders/16daRNa120rpUf-WR
 ### Presentation Signups
 **Due Date: Friday, February 2nd**
 
-Choose a music game [(here's a list - please sign up on the tab that says "sign up sheet")](https://docs.google.com/spreadsheets/d/1jrs-j64IExLIgY9EwGUMVNtx5XeZGoXFid5T1DQGcQQ/edit?usp=sharing) and play it for at least 2-3 hours. Some are available in the library, check with a librarian for the best time to try it out. This can be done solo or in pairs
+Choose a music game [(here's a list - please sign up on the tab that says "sign up sheet")](https://docs.google.com/spreadsheets/d/1QNi2AZivYpDsJyohbw2X5wC5lrwh1bhnnVS5RnOuZGA/edit?usp=sharing) and play it for at least 2-3 hours. Some are available in the library, check with a librarian for the best time to try it out. This can be done solo or in pairs
 
 Prepare a few slides on the game, including some representative gameplay footage. This could be your own capture or from Youtube.
 
