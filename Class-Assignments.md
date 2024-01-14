@@ -8,7 +8,7 @@ Make groups (no more than 3 people per group) and choose a tool on the [Chrome M
 
 Prepare to submit the rules to the class and to playtest this game next week.
 
-Submit the rules [here](https://drive.google.com/drive/folders/1P7BQyLieV5v8r71HKbtBuKgccwLd8_dR?usp=share_link)
+Submit the rules [here](https://drive.google.com/drive/folders/16daRNa120rpUf-WRX84eaFpzsF8qP7Ht?usp=sharing)
 
 Due Date: Friday, February 2nd
 
