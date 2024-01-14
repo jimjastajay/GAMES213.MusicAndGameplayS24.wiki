@@ -1,6 +1,6 @@
 Class Assignments
 
-ASSIGNMENT 1 - CRITICAL PLAY
+## ASSIGNMENT 1 - CRITICAL PLAY
 
 ### Prototyping
 **Due Date: Friday, February 2nd**
