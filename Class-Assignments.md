@@ -4,7 +4,7 @@ ASSIGNMENT 1 - CRITICAL PLAY
 
 ### Prototyping
 
-Make groups (no more than 3 people per group) and choose a tool on the [Chrome Music Lab website](https://musiclab.chromeexperiments.com/) Create a hybrid digital/analog game using one or two of the tools on this page. Choose no more than two tools. The digital component can only be tools on the [Chrome Music Lab website](https://musiclab.chromeexperiments.com/)
+Make groups (no more than 3 people per group) and choose a tool on the [Chrome Music Lab website](https://musiclab.chromeexperiments.com/) Create a multiplayer game using one or two of the tools on this page. Can be a digital/analog hybrid game. Choose no more than two tools. The digital component can only be tools on the [Chrome Music Lab website](https://musiclab.chromeexperiments.com/)
 
 Prepare to submit the rules to the class and to playtest this game next week.
 
