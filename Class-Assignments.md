@@ -24,7 +24,7 @@ Plan your presentations to be between 5 and 10 min
 
 [Here's an example of a diagram for a rhythm game](https://docs.google.com/presentation/d/1Pl_uIhXVeKxc68j_StanUHqt6KlMPqjsIHFWX5RhWVQ/edit?usp=sharing)
 
-[The manual for electroplankton is full of sound toy diagrams](https://www.nintendo.com/consumer/gameslist/manuals/DS_Electroplankton.pdf)
+[The manual for electroplankton is full of sound toy diagrams](https://drive.google.com/file/d/1t9O_FzbzB6wj7qiTbE6UQUHas7iNIf4g/view?usp=sharing)
 
 We're going to have 3 'show-and-tell' days, one for each broad category of music game:
 
