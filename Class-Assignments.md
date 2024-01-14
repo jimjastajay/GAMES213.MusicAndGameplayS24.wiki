@@ -32,7 +32,7 @@ Sound Toys: Friday, February 23rd
 
 Rhythm Games: Friday, March 29th
 
-Synesthetic/Hybrid Games: Friday, April 19th
+Synesthetic/Hybrid Games: Friday, April 26th
 
 So, for example, if you pick ElectroPlankton, a sound toy, you will need to present your slides on Friday, February 23rd
 
