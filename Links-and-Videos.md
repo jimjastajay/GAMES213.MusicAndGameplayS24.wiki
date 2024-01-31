@@ -1,6 +1,5 @@
 ## Class 1
 
-* Videos
 * [Suite for Toy Piano | John Cage](https://www.youtube.com/watch?v=TqaaSK83CEQ)
 * [John Cage Imaginary Landscape No 5 1952 (with score)](https://www.youtube.com/watch?v=GrtUV0xYQN0)
 * [Lutoslawski Venetian Games](https://www.youtube.com/watch?v=uIN5euk7qN8)
