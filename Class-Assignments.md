@@ -1,5 +1,16 @@
 Class Assignments
 
+## ASSIGNMENT 2 - Sound Toy Prototype 1
+
+**Due Date: Friday, February 9th**
+
+Working alone or in pairs, make a sound toy prototype. You can either make a mod of the example project or start from scratch. if you make a mod of the example project, you must make significant changes. Think about visual improvements / theming - this could be more abstract (like Panoramical) or more literal (like Biophilia). Maybe start with some new sounds (you should definitely do this!), and see what kind of world they invoke.
+
+You can download the Unity Package with the example project [here](https://drive.google.com/file/d/1YaYdyaRzkxE0wLhBc4JMOBdTGhAmqNmV/view?usp=sharing)
+
+You can submit your builds [HERE](https://drive.google.com/drive/folders/1jX0UnygK1TwW7IKfqPCXCajtpSWuj1bo?usp=sharing)
+
+
 ## ASSIGNMENT 1 - CRITICAL PLAY
 
 ### Prototyping
