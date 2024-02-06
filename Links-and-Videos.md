@@ -1,3 +1,16 @@
+## Class 2
+
+* [Ornette Coleman - Congeniality](https://www.youtube.com/watch?v=9GB9RazkRrM)
+* [Pocket Operators!](https://www.youtube.com/watch?v=aBnc9Y0iOBQ)
+* [REASON COMPACT by Propellerhead - Demo for the iPad](https://www.youtube.com/watch?v=nhw7YaEExxI)
+* [Thicket, iPad app](https://www.youtube.com/watch?v=SWuHDYDQ9C8)
+* [Ball Droppings](https://www.youtube.com/watch?v=HnxVwpaLNsM)
+* []()
+* []()
+* []()
+* []()
+* []()
+
 ## Class 1
 
 * [Suite for Toy Piano | John Cage](https://www.youtube.com/watch?v=TqaaSK83CEQ)
