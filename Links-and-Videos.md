@@ -5,11 +5,10 @@
 * [REASON COMPACT by Propellerhead - Demo for the iPad](https://www.youtube.com/watch?v=nhw7YaEExxI)
 * [Thicket, iPad app](https://www.youtube.com/watch?v=SWuHDYDQ9C8)
 * [Ball Droppings](https://www.youtube.com/watch?v=HnxVwpaLNsM)
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Bloom: 10 Worlds by Brian Eno & Peter Chilvers - 01 Origin](https://www.youtube.com/watch?v=JEBofVEEeIE)
+* [björk: full biophilia app suite](https://www.youtube.com/watch?v=dikvJM__zA4)
+* [Seaquence App Demo](https://www.youtube.com/watch?v=sO59g51Ich8)
+* [What is Panoramical?](https://www.youtube.com/watch?v=ym5ybqkCVX8)
 
 ## Class 1
 
