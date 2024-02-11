@@ -1,5 +1,15 @@
 Class Assignments
 
+## ASSIGNMENT 3 - Sound Toy Prototype 2
+
+**Due Date: Friday, February 16th**
+
+Continue working on your sound toy prototype, or begin a new one incorporating the things you learned the previous week. 
+
+This time, incorporate some rhythmic elements to your game. You can write your own code or use the Clock.cs and ReactOnBeat.cs scripts. You can download the Unity Package [HERE](https://drive.google.com/file/d/11p3J9HgP9hhnXvjb6o0bBJn5zhXkSyTN/view?usp=sharing)
+
+You can submit your builds [HERE](https://drive.google.com/drive/folders/1fBUUoVzmus0XsSIaN41yHGFpoymBACMP?usp=sharing)
+
 ## ASSIGNMENT 2 - Sound Toy Prototype 1
 
 **Due Date: Friday, February 9th**
