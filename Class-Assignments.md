@@ -1,5 +1,13 @@
 Class Assignments
 
+## ASSIGNMENT 3 - Sound Toy Prototype 3
+
+**Due Date: Friday, February 23rd**
+
+Continue working on your sound toy prototype, but introduce synths. You can use the scripts provided [HERE](https://drive.google.com/file/d/1oh5E8a-xNI_PwsRFDsd5_7aAGfh_bU4r/view?usp=share_link)
+
+Additionally, include a one page drawn diagram of how your sound toy works. You can view an example of how it looks [HERE](https://drive.google.com/file/d/1t9O_FzbzB6wj7qiTbE6UQUHas7iNIf4g/view?usp=share_link)
+
 ## ASSIGNMENT 3 - Sound Toy Prototype 2
 
 **Due Date: Friday, February 16th**
