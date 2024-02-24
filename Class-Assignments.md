@@ -1,5 +1,17 @@
 Class Assignments
 
+## ASSIGNMENT 4 - Box Art Music Loop
+
+**Due Date: Friday, March 1st**
+
+Compose music based off the boxart for a game. Create a musical loops around 20-40 seconds to accompany the box art from [this folder](https://drive.google.com/drive/folders/1bYZeCOyG1ugdOc1AVSP5qhKobMFzRPnR?usp=drive_link).
+
+Submit your loop [HERE](https://drive.google.com/drive/folders/1r1K-Nc0TPuJVgygw6Q1S_k9zoRkTCbeT?usp=sharing). IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION. We're going to do that part in class.
+
+For the music loop, you can construct a loop by putting together individual chunks. You can find loop resources [here](https://drive.google.com/drive/u/1/folders/0B5Hp6XEIB3GiSURuMVhSNFgxT0U?resourcekey=0-RYfZdF69zz12Q3RQkp_Uzw). You can also compose your own music if you want! 
+
+Make sure that the track loops! This means that it should not sound like it ends, but start from the beginning seamlessly. 
+
 ## ASSIGNMENT 3 - Sound Toy Prototype 3
 
 **Due Date: Friday, February 23rd**
