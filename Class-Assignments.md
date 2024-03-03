@@ -1,5 +1,10 @@
 Class Assignments
 
+## ASSIGNMENT 5 - Rhythmic Environment
+
+
+
+
 ## ASSIGNMENT 4 - Box Art Music Loop
 
 **Due Date: Friday, March 1st**
