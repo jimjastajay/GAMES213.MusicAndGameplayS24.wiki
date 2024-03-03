@@ -2,8 +2,11 @@ Class Assignments
 
 ## ASSIGNMENT 5 - Rhythmic Environment
 
+**Due Date: Friday, March 8th**
 
+Using the Wwise (mandatory to use Wwise), build a rhythmic environment where the world reacts to the music.
 
+You can start from scratch, or build off the template from [this folder]() 
 
 ## ASSIGNMENT 4 - Box Art Music Loop
 
