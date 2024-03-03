@@ -6,7 +6,9 @@ Class Assignments
 
 Using the Wwise (mandatory to use Wwise), build a rhythmic environment where the world reacts to the music.
 
-You can start from scratch, or build off the template from [this folder](#).
+You can start from scratch, or build off [this template](https://drive.google.com/file/d/1pkfziF9BJVECm8bDZSXnHOBYagSyBPHn/view?usp=sharing).
+
+Remember, you must use Wwise!
 
 ## ASSIGNMENT 4 - Box Art Music Loop
 
