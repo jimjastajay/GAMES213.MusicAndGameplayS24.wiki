@@ -1,5 +1,11 @@
 Class Assignments
 
+## ASSIGNMENT 6 - Rhythm Game Prototype 1
+
+**Due Date: Friday, March 15th**
+
+Use the updated RhythmManager.cs [HERE](https://drive.google.com/file/d/1zkmIWaI3cZbKmNqISBsZyWD9AJ0qqjB0/view?usp=share_link) script to begin working on a rhythm game. The updated script adds functionality for custom User Cues that allow for more precise control on when actions are triggered. 
+
 ## ASSIGNMENT 5 - Rhythmic Environment
 
 **Due Date: Friday, March 8th**
