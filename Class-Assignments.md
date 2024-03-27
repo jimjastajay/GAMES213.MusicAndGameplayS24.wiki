@@ -1,5 +1,11 @@
 Class Assignments
 
+## ASSIGNMENT 7 - Rhythm Game Prototype 2
+
+**Due Date: Friday, March 29th**
+
+Use the updated RhythmManager.cs [HERE](https://drive.google.com/file/d/1zkmIWaI3cZbKmNqISBsZyWD9AJ0qqjB0/view?usp=share_link) script to begin working on a rhythm game. The updated script adds functionality for reading MIDI Data.
+
 ## ASSIGNMENT 6 - Rhythm Game Prototype 1
 
 **Due Date: Friday, March 15th**
