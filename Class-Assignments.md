@@ -102,3 +102,5 @@ Synesthetic/Hybrid Games: Friday, April 26th
 So, for example, if you pick ElectroPlankton, a sound toy, you will need to present your slides on Friday, February 23rd
 
 On these days we will use your critical play studies to examine how music can be informed by gameplay (and vice versa).
+
+Submit the slides [HERE](https://drive.google.com/drive/folders/1WIjsLOi6U-Us9-Qb983vsNSa_JGe-5AH?usp=sharing)
