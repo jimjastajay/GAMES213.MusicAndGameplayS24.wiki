@@ -1,5 +1,7 @@
 Class Assignments
 
+RTPC Script [HERE](https://drive.google.com/file/d/197IjDd2_NouOaQW5GbhKRDTdJiph-Lgj/view?usp=sharing)
+
 ## ASSIGNMENT 7 - Rhythm Game Prototype 2
 
 **Due Date: Friday, March 29th**
