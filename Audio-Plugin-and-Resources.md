@@ -2,7 +2,7 @@ Sources for free (or affordable) sound effects and VSTs plugins:
 
 [Reaper Tutorials](https://www.reaper.fm/videos.php)
 
-SFX:
+### SFX
 
 [The Audio For Digital Games Resources](https://drive.google.com/drive/folders/0B5Hp6XEIB3GidGdleXRBbDFWamc?resourcekey=0-CgoGAbWmlXOXL6p74OyFGg&usp=sharing)
 
@@ -12,14 +12,16 @@ SFX:
 Reaper Tools:
 
 [SWS Extension](https://www.sws-extension.org/) - This is great if you intend to use Reaper after this class. It adds a lot of useful actions and scripts.
-Standalone Tools:
+
+### Standalone Tools
 
 [Chiptone](https://sfbgames.itch.io/chiptone) - A spiritual successor to BFXR, quick way to make retro-style sound effects.
 
 [SFXR](https://sfxr.me/) - Based on SFXR/BFXR, but ported to javascript so it runs in a browser.
 
 [Bespoke](https://www.bespokesynth.com/) - a unique patcher-style synthesizer by a developer at Harmonix Games.
-VST effects:
+
+### VST effects
 
 [Valhalla](https://valhalladsp.com/) - check out Freq Echo and Supermassive. Both are free, I use them all the time.
 
@@ -33,7 +35,7 @@ also, that website has a great round up with [dozens more free plugins](https://
 
 [OTT](https://splice.com/plugins/3788-ott-vst-au-by-xfer-records) - This is as aggressive as dynamic range compression gets. It can transform sounds dramatically. Very useful in Sound Effect design.
 
-VST instruments:
+### VST instruments
 
 Free Options
 
