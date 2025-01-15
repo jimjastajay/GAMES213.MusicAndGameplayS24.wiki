@@ -32,6 +32,7 @@ also, that website has a great round up with [dozens more free plugins](https://
 [Krush](https://www.tritik.com/product/krush/) - This bit crusher combines multiple kinds of distortion: sample rate reduction, overdrive (clipping/overloading), and bit rate reduction. Useful for creating lo-fi and retro sounds.
 
 [OTT](https://splice.com/plugins/3788-ott-vst-au-by-xfer-records) - This is as aggressive as dynamic range compression gets. It can transform sounds dramatically. Very useful in Sound Effect design.
+
 VST instruments:
 
 Free Options
